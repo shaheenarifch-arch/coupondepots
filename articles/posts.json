@@ -51,5 +51,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "air mattress repair kit for small leaks",
+    "title": "Air Mattress Repair Kit for Small Leaks: Find and Fix",
+    "description": "Use an air mattress repair kit for small leaks the right way: find the slow leak, check valves and seams, and know when to replace the mattress.",
+    "file": "air-mattress-repair-kit-for-small-leaks.html",
+    "date": "2026-12-08",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
