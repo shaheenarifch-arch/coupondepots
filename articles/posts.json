@@ -65,5 +65,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "how to set up self cleaning litter box",
+    "title": "How to Set Up Self Cleaning Litter Box: A Full Guide",
+    "description": "See how to set up self cleaning litter box units: what to prepare, ordered steps, safety checks, troubleshooting and what to verify on the product page.",
+    "file": "how-to-set-up-self-cleaning-litter-box.html",
+    "date": "2026-12-15",
+    "archetype": "how_to",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
