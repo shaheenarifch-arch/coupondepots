@@ -79,5 +79,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "best christmas gifts for kids under $30",
+    "title": "Best Christmas Gifts for Kids Under $30: 4 Options Compared",
+    "description": "Looking for the best christmas gifts for kids under $30? Compare four Swedish candy bauble gift options, with buying tips and checks before you order.",
+    "file": "best-christmas-gifts-for-kids-under-30.html",
+    "date": "2026-12-19",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
