@@ -507,6 +507,24 @@
         "pos": "50% 50%",
         "alt": "LOKITHOR J401X portable jump starter"
       }
+    },
+    {
+      "mid": 91049,
+      "aff": 3067297,
+      "slug": "lucy",
+      "name": "Lucy",
+      "cat": "health",
+      "cat_label": "Nicotine Products (21+ only)",
+      "site": "https://lucy.co/",
+      "tagline": "Nicotine pouches, gum and breakers. For adults 21 and over only",
+      "short": "Lucy sells nicotine pouches, nicotine gum and breakers to adults 21 and over who already use nicotine. Pouches start at $26.95, free shipping over $80, and 10% off a first order with email signup. Age verification applies at checkout. Warning: nicotine is an addictive chemical; not for non-users, anyone under 21, or during pregnancy.",
+      "image": {
+        "src": "https://lucy.co/cdn/shop/files/OpenGraph_Large_75142aeb-1ddd-4c95-8e2c-c9bca161b5ba.png",
+        "w": 1200,
+        "h": 630,
+        "pos": "50% 50%",
+        "alt": "Lucy nicotine gum and pouches"
+      }
     }
   ],
   "offers": [
