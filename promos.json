@@ -1,6 +1,6 @@
 {
   "_help": "Written daily by automation/promo-pipeline.gs from Awin promo emails (see automation/README.md). You can also edit it by hand: add a brand under brands and its codes under offers. Offers without 'expires' stay listed for 30 days from 'listed'. Set \"blocked\": true on a brand to hide it. Rakuten brands (network \"rakuten\") carry their own tracking link in \"link\" on the brand and on each offer.",
-  "updated": "2026-11-05",
+  "updated": "2026-12-20",
   "config": {
     "signup_url": ""
   },
@@ -452,6 +452,60 @@
         "h": 532,
         "pos": "50% 50%",
         "alt": "Keeper password manager vault on a laptop"
+      }
+    },
+    {
+      "mid": 129213,
+      "aff": 3067297,
+      "slug": "gift-card-discounts",
+      "name": "Gift Card Discounts",
+      "cat": "gifts",
+      "cat_label": "Gift Cards",
+      "site": "https://www.giftcarddiscounts.com/",
+      "tagline": "300+ discounted gift card deals every day",
+      "short": "Gift Card Discounts is a membership directory that tracks 300+ daily discounted gift card deals, up to about 50% off, from Costco, Sam's Club, BJ's and Card Depot. It doesn't sell gift cards itself; it shows members where today's deals are.",
+      "image": {
+        "src": "https://www.giftcarddiscounts.com/logo-light.png",
+        "w": 701,
+        "h": 415,
+        "pos": "50% 50%",
+        "alt": "Gift Card Discounts logo"
+      }
+    },
+    {
+      "mid": 131895,
+      "aff": 3067297,
+      "slug": "kingsong",
+      "name": "KingSong",
+      "cat": "outdoor",
+      "cat_label": "Electric Unicycles & Scooters",
+      "site": "https://www.kingsong.com/",
+      "tagline": "Electric unicycles and e-scooters",
+      "short": "KingSong makes electric unicycles (EUCs), adult e-scooters and kids' scooters, from the 16X and S19 unicycles to the E1 scooter.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0944/8911/6985/files/KINGSONG-16X.3.webp",
+        "w": 1200,
+        "h": 1200,
+        "pos": "50% 50%",
+        "alt": "KingSong 16X electric unicycle"
+      }
+    },
+    {
+      "mid": 48541,
+      "aff": 3067297,
+      "slug": "lokithor",
+      "name": "LOKITHOR",
+      "cat": "tech",
+      "cat_label": "Car Jump Starters",
+      "site": "https://www.lokithorshop.com/",
+      "tagline": "Portable jump starters and tire inflators",
+      "short": "LOKITHOR makes portable car jump starters, tire inflators, battery chargers and emergency power packs for cars, trucks and boats.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0551/0912/4272/files/J401X_-3_1.webp",
+        "w": 1200,
+        "h": 1200,
+        "pos": "50% 50%",
+        "alt": "LOKITHOR J401X portable jump starter"
       }
     }
   ],
@@ -997,6 +1051,53 @@
       "source": "Rakuten text link 2026-11-26",
       "link": "https://click.linksynergy.com/fs-bin/click?id=Lg3HrbhoGSk&offerid=2065364.2&type=3&subid=0&u1=cd-keeper-deal",
       "url": "https://www.keepersecurity.com/"
+    },
+    {
+      "mid": 129213,
+      "code": "GCD15",
+      "value": "15%",
+      "unit": "OFF",
+      "title": "15% off your first Gift Card Discounts membership payment",
+      "detail": "Works on any plan (monthly, 6-month or annual). One use per customer. Enter the code at checkout.",
+      "holiday": true,
+      "listed": "2026-12-20",
+      "source": "Awin invitation 2026-12-17"
+    },
+    {
+      "mid": 131895,
+      "code": "KSXMAS50",
+      "value": "$50",
+      "unit": "OFF",
+      "title": "$50 off KingSong electric unicycles over $500",
+      "detail": "Christmas code for electric unicycles priced over $500. Enter the code at checkout.",
+      "url": "https://www.kingsong.com/",
+      "holiday": true,
+      "listed": "2026-12-20",
+      "source": "Awin invitation 2026-12-09"
+    },
+    {
+      "mid": 131895,
+      "code": "KSXMAS20",
+      "value": "$20",
+      "unit": "OFF",
+      "title": "$20 off KingSong e-scooters over $100",
+      "detail": "Christmas code for e-scooters priced over $100. Enter the code at checkout.",
+      "url": "https://www.kingsong.com/",
+      "holiday": true,
+      "listed": "2026-12-20",
+      "source": "Awin invitation 2026-12-09"
+    },
+    {
+      "mid": 48541,
+      "code": "AWIN10",
+      "value": "10%",
+      "unit": "OFF",
+      "title": "10% off LOKITHOR jump starters and inflators",
+      "detail": "Selected products are excluded and the code can't be combined with other offers.",
+      "expires": "2026-12-31",
+      "holiday": true,
+      "listed": "2026-12-20",
+      "source": "Awin welcome email 2026-12-14"
     }
   ]
 }
