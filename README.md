@@ -14,7 +14,7 @@ Coupon codes from Awin promo emails are added every day by the email-to-site pip
 ## Add a new vendor
 Edit `build.py`: add the brand to `BRANDS`, add its offers to `OFFERS`, and add its page copy to `STORE_CONTENT`. Then run `python3 build.py`. The homepage, store page, sitemap, llms.txt and schema all update automatically.
 
-## Amazon picks (Amazon Associates, tracking ID `get786-20`)
+## Amazon picks (Amazon Associates, tracking ID `coupondepotsbf-20`)
 Homepage section `#amazon-picks` (first 8 products) and the full page `/amazon-deals/` (all products, grouped by category).
 
 To add or swap a product, edit `AMAZON_PICKS` in `build.py`:
