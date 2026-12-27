@@ -107,7 +107,7 @@ jobs:
         # https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
         run: |
           python3 - <<'PY'
-          import pathlib, datetime, xml.etree.ElementTree as ET
+          import json, pathlib, shutil, xml.etree.ElementTree as ET
           ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
           ET.register_namespace("", ns)
           site = pathlib.Path("_site")
@@ -116,20 +116,27 @@ jobs:
           root = tree.getroot()
           have = {u.findtext(f"{{{ns}}}loc", "").strip() for u in root.findall(f"{{{ns}}}url")}
           added = 0
+          # Real publish dates from articles/posts.json (file times are just the deploy time).
+          manifest = site / "articles" / "posts.json"
+          dates = {p["file"]: p.get("date", "") for p in json.loads(manifest.read_text(encoding="utf-8"))} if manifest.exists() else {}
+          dates["index.html"] = max(dates.values(), default="")
           for d in ("articles", "author"):
               for f in sorted((site / d).rglob("*.html")) if (site / d).is_dir() else []:
                   rel = f.relative_to(site).as_posix()
                   url = "https://coupondepots.info/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
                   if url in have:
                       continue
-                  day = datetime.date.fromtimestamp(f.stat().st_mtime).isoformat()
+                  day = dates.get(f.name, "") if d == "articles" else ""
                   u = ET.SubElement(root, f"{{{ns}}}url")
                   ET.SubElement(u, f"{{{ns}}}loc").text = url
-                  ET.SubElement(u, f"{{{ns}}}lastmod").text = day
+                  if day:
+                      ET.SubElement(u, f"{{{ns}}}lastmod").text = day
                   ET.SubElement(u, f"{{{ns}}}priority").text = "0.8" if rel.endswith("index.html") else "0.7"
                   have.add(url); added += 1
           ET.indent(tree)
           tree.write(path, encoding="utf-8", xml_declaration=True)
+          # Same list under a second name: Search Console got stuck on "Couldn't fetch" for sitemap.xml (Dec 2026).
+          shutil.copyfile(path, site / "sitemap-pages.xml")
           print(f"sitemap: added {added} URL(s), {len(have)} total")
           PY
       - name: Add blog bot posts to llms.txt
