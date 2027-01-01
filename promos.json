@@ -688,6 +688,16 @@
   ],
   "offers": [
     {
+      "mid": 124734,
+      "value": "62%",
+      "unit": "OFF",
+      "upto": true,
+      "title": "New Year sale, up to 62% off with a subscription",
+      "detail": "No code. Applies to subscription orders, with free gifts on eligible first subscriptions.",
+      "listed": "2027-01-01",
+      "source": "Arq8 affiliate email 2026-12-29"
+    },
+    {
       "mid": 99013,
       "code": "HELLO2027",
       "value": "10%",
