@@ -9,7 +9,7 @@ Premium rebuild of coupondepots.info. Every coupon is on the homepage, each vend
 4. Google Search Console: verification meta is kept. Resubmit `https://coupondepots.info/sitemap.xml`.
 
 ## New codes arrive automatically
-A Claude scheduled task reads the Awin promo emails each morning and updates `promos.json`; the deploy builds the site from `source.zip` + `promos.json` on every push and once a day. Rules, format and help: [automation/README.md](automation/README.md).
+A Claude scheduled task reads the Awin promo emails once a month and updates `promos.json`; the deploy builds the site from `source.zip` + `promos.json` on every push and once a day. Rules, format and help: [automation/README.md](automation/README.md).
 
 ## Add a new store
 Add it to `brands` in `promos.json` (with a real product photo from its own site), or to `stores.json` inside `source.zip`. The home page, store page, calculator, sitemap, llms.txt and schema update on the next deploy.
