@@ -66,6 +66,8 @@ jobs:
           # Author page the post bylines link to (/author/shaheen-arif/).
           if [ -d author ]; then cp -r author _site/author; fi
           ls _site _site/img
+      - name: Give blog bot posts and the author page the site header, footer and look
+        run: python3 scripts/skin_articles.py _site
       - name: Add the Powered by GetServices.ai badge to pages without one (blog bot posts, author page)
         working-directory: _site
         run: |

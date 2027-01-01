@@ -9,13 +9,16 @@ Premium rebuild of coupondepots.info. Every coupon is on the homepage, each vend
 4. Google Search Console: verification meta is kept. Resubmit `https://coupondepots.info/sitemap.xml`.
 
 ## New codes arrive automatically
-Coupon codes from Awin promo emails are added every day by the email-to-site pipeline: Gmail → `automation/promo-pipeline.gs` → `promos.json` → deploy. Setup and help: [automation/README.md](automation/README.md). The deploy now builds the site from `build.py` on every push and once a day, so expired codes drop off on their own.
+A Claude scheduled task reads the Awin promo emails each morning and updates `promos.json`; the deploy builds the site from `source.zip` + `promos.json` on every push and once a day. Rules, format and help: [automation/README.md](automation/README.md).
 
-## Add a new vendor
-Edit `build.py`: add the brand to `BRANDS`, add its offers to `OFFERS`, and add its page copy to `STORE_CONTENT`. Then run `python3 build.py`. The homepage, store page, sitemap, llms.txt and schema all update automatically.
+## Add a new store
+Add it to `brands` in `promos.json` (with a real product photo from its own site), or to `stores.json` inside `source.zip`. The home page, store page, calculator, sitemap, llms.txt and schema update on the next deploy.
+
+## Home page (January 2027)
+"What's in your cart?" works out the best code from each offer's `calc` rule (`static/assets/app.js`). Below it: the board of codes, sales with no code, company registration (`START` in `build.py`), UAE and Saudi codes, then stores with no code.
 
 ## Amazon picks (Amazon Associates, tracking ID `coupondepotsbf-20`)
-Homepage section `#amazon-picks` (first 8 products) and the full page `/amazon-deals/` (all products, grouped by category).
+Homepage section `#amazon-picks` (first 4 products) and the full page `/amazon-deals/` (all products, grouped by category).
 
 To add or swap a product, edit `AMAZON_PICKS` in `build.py`:
 - `asin`: the 10-character code after `/dp/` in the Amazon product URL.
@@ -27,7 +30,7 @@ To add or swap a product, edit `AMAZON_PICKS` in `build.py`:
 Rules ([Amazon Associates Operating Agreement](https://affiliate-program.amazon.com/help/operating/agreement)): no prices, % off or star ratings (only allowed via Amazon's Product Advertising API, which unlocks after 3 sales); no coupon codes for Amazon items; keep the line "As an Amazon Associate I earn from qualifying purchases." visible. Change the tag in one place: `AMAZON_TAG`.
 
 ## Included
-- One-page coupon board with filter/search, reveal-and-copy codes, ticket-style cards
+- One-page coupon board with filter/search, tap-to-copy codes
 - 6 store guides (`/store/{brand}-coupon-code/`), 4 blog guides, About, How we verify, Disclosure, Contact, Privacy, Terms
 - JSON-LD: Organization, WebSite + SearchAction, WebPage, BreadcrumbList, FAQPage, BlogPosting, ItemList
 - sitemap.xml (indexable pages only), robots.txt (AI crawlers allowed), llms.txt, a real 404.html
