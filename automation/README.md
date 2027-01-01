@@ -1,8 +1,15 @@
 # CouponDepots: how new codes get on the site
 
-Once a month (the 2nd, 5:38 AM Eastern) a Claude scheduled task reads the past month's Awin promo emails in Gmail, adds the codes to [`promos.json`](../promos.json) and pushes to `main`. The [deploy](https://github.com/shaheenarifch-arch/coupondepots/actions) then builds [coupondepots.info](https://coupondepots.info/). It runs inside the Claude plan, so there is no separate API bill.
+Once a month (the 2nd, 5:38 AM Eastern) a Claude scheduled task collects the month's codes from every affiliate network (Awin, Rakuten, CJ, DCMnetwork, Impact, Travelpayouts and stores that write directly), adds the codes to [`promos.json`](../promos.json) and pushes to `main`. The [deploy](https://github.com/shaheenarifch-arch/coupondepots/actions) then builds [coupondepots.info](https://coupondepots.info/). It runs inside the Claude plan, so there is no separate API bill.
 
 `promo-pipeline.gs` is the older Apps Script version. It was never switched on and needs a paid API key. Leave it off while the scheduled task runs.
+
+## Where the codes come from
+
+- **Gmail:** Awin promo emails, plus any affiliate email from another network or a store's own affiliate manager.
+- **Network dashboards:** Rakuten and CJ keep most codes in their own sites, so the task reads those in Chrome. It needs the computer on, Chrome open and the accounts signed in: [Rakuten](https://publisher.rakutenadvertising.com), [CJ](https://members.cj.com). If one is signed out, that network is skipped and reported.
+
+Stores outside Awin need their own tracking link in the brand's `link` field, and `network` set (`Rakuten`, `CJ`, `DCMnetwork`). `mid` is that network's advertiser ID.
 
 ## Rules
 
