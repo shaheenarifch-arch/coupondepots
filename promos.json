@@ -688,6 +688,78 @@
   ],
   "offers": [
     {
+      "mid": 109230,
+      "code": "TBAFF5",
+      "value": "5%",
+      "unit": "OFF",
+      "title": "5% off everything",
+      "detail": "Sitewide at TSAR BOMBA.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2027-01-01",
+      "calc": {
+        "pct": 5,
+        "min": 0
+      },
+      "expires": "2027-02-28"
+    },
+    {
+      "mid": 70534,
+      "value": "$3.99",
+      "unit": "FROM",
+      "title": "Weekly flash deals, from $3.99",
+      "detail": "No code. Flash sale prices show on the product pages.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2026-12-31",
+      "expires": "2027-01-07",
+      "url": "https://www.incerunmen.com/collections/flash-deals-261231"
+    },
+    {
+      "mid": 124966,
+      "value": "50%",
+      "unit": "OFF",
+      "title": "Second pair of glasses, 50% off",
+      "detail": "New Year deal. Runs until 9:59 AM Central on the last day.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2026-12-31",
+      "expires": "2027-01-10",
+      "url": "https://eydology.com/pages/new-year-2027",
+      "only": "a second pair of glasses"
+    },
+    {
+      "mid": 124966,
+      "value": "$0",
+      "unit": "FRAME",
+      "title": "A new $0 frame every day",
+      "detail": "One new $0 frame each day of the New Year event. Runs until 9:59 AM Central on the last day.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2026-12-31",
+      "expires": "2027-01-10",
+      "url": "https://eydology.com/pages/new-year-2027"
+    },
+    {
+      "mid": 124966,
+      "value": "80%",
+      "unit": "OFF",
+      "title": "New Year glasses deals, up to 80% off",
+      "detail": "Runs until 9:59 AM Central on the last day.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2026-12-31",
+      "expires": "2027-01-10",
+      "url": "https://eydology.com/pages/new-year-2027",
+      "upto": true
+    },
+    {
+      "mid": 97969,
+      "value": "7%",
+      "unit": "OFF",
+      "title": "Multi-pack batteries, up to 7% off",
+      "detail": "5% off one pack, 6% off two, 7% off four.",
+      "listed": "2027-01-02",
+      "source": "Awin email 2026-12-31",
+      "expires": "2027-01-04",
+      "upto": true
+    },
+    {
       "mid": 124734,
       "value": "62%",
       "unit": "OFF",
@@ -874,15 +946,16 @@
       "code": "KSNY100",
       "value": "$100",
       "unit": "OFF",
-      "title": "$100 off orders over $1,000",
-      "detail": "New Year code. Takes $100 off when the order is over $1,000.",
+      "title": "$100 off electric unicycles over $1,000",
+      "detail": "Eligible electric unicycles only.",
       "listed": "2027-01-01",
       "source": "Awin email 2026-12-31",
       "calc": {
         "amt": 100,
         "min": 1000,
         "over": true
-      }
+      },
+      "only": "an electric unicycle"
     },
     {
       "mid": 131895,
